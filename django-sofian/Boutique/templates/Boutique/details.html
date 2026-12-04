@@ -1,0 +1,24 @@
+{% extends 'boutique/base.html'%}
+
+{% block content %}
+<h2>liste Simple des Détails</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>N command</th>
+            <th>Réf Produit</th>
+            <th>Quantité</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for d in details %}
+        <tr>
+            <th>{{d.commande_id}}</th>
+            <th>{{d.produit_id}}</th>
+            <th>{{d.qcom}}</th>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
